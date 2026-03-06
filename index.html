@@ -2,13 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
   <title>Bad Influences — GT500 Club</title>
   <meta name="description" content="Bad Influences — GT500 Club. Performance inspired streetwear. Built in Los Angeles." />
+  <meta name="theme-color" content="#000000" />
   <link rel="preload" as="video" href="assets/hero.mp4" type="video/mp4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
   <header class="nav" id="top">
     <div class="nav__inner">
       <a class="brand" href="#top" aria-label="Bad Influences Home">BAD INFLUENCES</a>
@@ -19,7 +24,7 @@
         <a href="#faq">FAQ</a>
       </nav>
 
-      <a class="pill" href="#collection">Shop GT500 Club</a>
+      <a class="pill" href="#collection">Shop Now</a>
     </div>
   </header>
 
@@ -33,20 +38,54 @@
       <div class="hero__overlay"></div>
 
       <div class="hero__content">
-        <div class="kicker reveal">GT500 CLUB</div>
-        <h1 class="title reveal">BAD INFLUENCES</h1>
-        <p class="sub reveal">LOS ANGELES</p>
+        <div class="kicker reveal">GT500 CLUB — DROP 01</div>
+        <h1 class="title reveal" data-text="BAD INFLUENCES">BAD INFLUENCES</h1>
+        <p class="sub reveal">LOS ANGELES, CA</p>
 
         <div class="actions reveal">
-          <a class="btn btn--primary" href="#collection">Shop GT500 Club</a>
-          <a class="btn btn--ghost" href="#story">Built in LA</a>
-        </div>
-
-        <div class="scroll-hint reveal" aria-hidden="true">
-          <div class="scroll-hint__dot"></div>
+          <a class="btn btn--primary" href="#collection">Enter The Club</a>
+          <a class="btn btn--ghost" href="#story">Our Story</a>
         </div>
       </div>
+
+      <div class="scroll-hint reveal" aria-hidden="true">
+        <div class="scroll-hint__line"></div>
+        <span class="scroll-hint__text">Scroll</span>
+      </div>
     </section>
+
+    <div class="marquee">
+      <div class="marquee__track">
+        <div class="marquee__content">
+          <span>GT500 Club</span>
+          <span>Performance Streetwear</span>
+          <span>Los Angeles</span>
+          <span>Limited Drop</span>
+          <span>Bad Influences</span>
+          <span>Built Different</span>
+          <span>GT500 Club</span>
+          <span>Performance Streetwear</span>
+          <span>Los Angeles</span>
+          <span>Limited Drop</span>
+          <span>Bad Influences</span>
+          <span>Built Different</span>
+        </div>
+        <div class="marquee__content" aria-hidden="true">
+          <span>GT500 Club</span>
+          <span>Performance Streetwear</span>
+          <span>Los Angeles</span>
+          <span>Limited Drop</span>
+          <span>Bad Influences</span>
+          <span>Built Different</span>
+          <span>GT500 Club</span>
+          <span>Performance Streetwear</span>
+          <span>Los Angeles</span>
+          <span>Limited Drop</span>
+          <span>Bad Influences</span>
+          <span>Built Different</span>
+        </div>
+      </div>
+    </div>
 
     <section class="section" id="collection">
       <div class="section__head reveal">
@@ -56,28 +95,28 @@
 
       <div class="grid">
         <a class="card reveal" href="#">
-          <div class="card__img placeholder"></div>
+          <div class="card__img"></div>
           <div class="card__meta">
             <div class="card__title">GT500 Club Hoodie — Black</div>
             <div class="card__price">$120</div>
           </div>
         </a>
         <a class="card reveal" href="#">
-          <div class="card__img placeholder"></div>
+          <div class="card__img"></div>
           <div class="card__meta">
             <div class="card__title">GT500 Club Hoodie — Midnight Blue</div>
             <div class="card__price">$120</div>
           </div>
         </a>
         <a class="card reveal" href="#">
-          <div class="card__img placeholder"></div>
+          <div class="card__img"></div>
           <div class="card__meta">
             <div class="card__title">GT500 Club Hoodie — Satin Red</div>
             <div class="card__price">$120</div>
           </div>
         </a>
         <a class="card reveal" href="#">
-          <div class="card__img placeholder"></div>
+          <div class="card__img"></div>
           <div class="card__meta">
             <div class="card__title">GT500 Club Hoodie — Glacier White</div>
             <div class="card__price">$120</div>
@@ -87,7 +126,7 @@
 
       <div class="cta-row reveal">
         <a class="btn btn--primary" href="#">Shop All</a>
-        <a class="btn btn--ghost" href="#faq">Shipping & FAQ</a>
+        <a class="btn btn--ghost" href="#faq">Shipping Info</a>
       </div>
     </section>
 
@@ -98,18 +137,20 @@
           <p>
             Bad Influences is an automotive lifestyle label — minimal, premium, and performance-driven.
             GT500 Club is the first drop: clean front branding, bold back graphics, and colorways that hit.
+            This isn't fast fashion. It's built for those who live the culture.
           </p>
           <div class="pills">
             <span class="pill2">Heavyweight fleece</span>
             <span class="pill2">Relaxed street fit</span>
             <span class="pill2">Premium print</span>
+            <span class="pill2">LA Made</span>
           </div>
         </div>
 
         <div class="panel reveal">
           <div class="panel__label">DROP 01</div>
           <div class="panel__value">GT500 CLUB</div>
-          <div class="panel__note">Limited run. Restocks not guaranteed.</div>
+          <div class="panel__note">Limited run. When it's gone, it's gone. No restocks guaranteed.</div>
           <a class="btn btn--primary" href="#collection">Shop Hoodies</a>
         </div>
       </div>
@@ -118,23 +159,28 @@
     <section class="section" id="faq">
       <div class="section__head reveal">
         <h2>FAQ</h2>
-        <p>Fast answers for launch.</p>
+        <p>Everything you need to know.</p>
       </div>
 
       <div class="faq">
         <details class="faq__item reveal">
           <summary>How does the hoodie fit?</summary>
-          <p>Relaxed streetwear fit. If you want a more fitted look, size down.</p>
+          <p>Relaxed streetwear fit with a slightly oversized silhouette. If you want a more fitted look, size down. Check our size guide for exact measurements.</p>
         </details>
 
         <details class="faq__item reveal">
           <summary>When do orders ship?</summary>
-          <p>Typically 2–5 business days after purchase. (Update this to match your policy.)</p>
+          <p>Orders ship within 2-5 business days. You'll receive tracking info via email as soon as your order is on the move.</p>
         </details>
 
         <details class="faq__item reveal">
-          <summary>Returns?</summary>
-          <p>7–14 day return window is common. Use whatever matches your store policy.</p>
+          <summary>What's your return policy?</summary>
+          <p>We offer a 14-day return window for unworn items with tags attached. Hit us up at support for any issues.</p>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>Will there be more drops?</summary>
+          <p>GT500 Club is just the beginning. Follow us on socials to be the first to know about future releases.</p>
         </details>
       </div>
     </section>
@@ -142,7 +188,7 @@
     <footer class="footer">
       <div class="footer__inner">
         <div class="footer__brand">BAD INFLUENCES</div>
-        <div class="footer__meta">© 2026 Bad Influences — Los Angeles</div>
+        <div class="footer__meta">2026 Bad Influences — Los Angeles, CA</div>
       </div>
     </footer>
   </main>
